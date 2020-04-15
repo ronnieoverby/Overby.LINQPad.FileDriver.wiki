@@ -17,6 +17,6 @@
    - That's the cache. Don't mess with that.
    - The name was chosen to avoid conflicts.
  - "I found a bug!"
-   - Good. [Let me know about it.](https://github.com/ronnieoverby/Overby.LINQPad.FileDriver/issues)
+   - Good. [Let me know about it.](https://github.com/ronnieoverby/Overby.LINQPad.FileDriver/issues/new)
  - "I have an idea!"
-   - Good. [Let me know about it.](https://github.com/ronnieoverby/Overby.LINQPad.FileDriver/issues)
+   - Good. [Let me know about it.](https://github.com/ronnieoverby/Overby.LINQPad.FileDriver/issues/new)
