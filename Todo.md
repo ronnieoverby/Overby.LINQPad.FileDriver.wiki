@@ -20,3 +20,4 @@
 - Remove all use of params (variadic function parameters) in hot paths (during parsing/~type detection~)
   - There are no optimization for these. An array is allocated EVERY SINGLE TIME
 - Custom bool strings
+- Custom null strings
