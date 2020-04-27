@@ -3,8 +3,6 @@
 - CI/CD
 - Enum inference 
 - Support more file types
-  - tsv
-  - any delimiter
   - xls[x]
   - fixed width "flat files"
   - json
@@ -12,12 +10,15 @@
 - Faster code-gen
   - More short-circuiting during type scanning
 - Edit/Save support
-- Directory recursion
-- Support CSV files without a header line
+- Support CSV files without a header line (in progress)
 - Utilities for easily writing files to the folder
 - Investigate writing indexes. Ooh la la
 - Auto populate when a query writes to the folder
 - Remove all use of params (variadic function parameters) in hot paths (during parsing/~type detection~)
   - There are no optimization for these. An array is allocated EVERY SINGLE TIME
-- Custom bool strings
-- Custom null strings
+- Custom bool strings (in progress)
+- Custom null strings (in progress)
+- Configuration API
+- Compressed file support
+  - Treat zip/tar as directory
+  - .gz.??? support
