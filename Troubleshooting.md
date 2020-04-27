@@ -1,20 +1,19 @@
-- CSV only for now. More file types will be supported.
-- The first line of each csv file will be treated as a header. Each value in that line will be the name of a property on the generated class. Support for headerless files will be added. For now just add a header line if it's missing, ya dingus!
+- CSV/TSV only for now. More file types will be supported.
+- The first line of each csv/tsv file will be treated as a header. Each value in that line will be the name of a property on the generated class. Support for headerless files is being added. For now just add a header line if it's missing, ya dingus!
 - "I don't see my file in the explorer!"
-  - Sub directories are not recursed. Ensure the file is in the top level. Recursion support will be added.
-  - The file needs a `.csv` extension.
+  - The file needs a `.csv` or `.tsv` extension.
   - Refresh the connection for newly added files.
 - "Populating the connection is slow!"
   - Code is being generated and compiled during every connection refresh.
-  - Each file's MD5 hash is computed during population.
+  - Each file's MD5 hash is computed during population if it's length or last write time has changed.
   - New/changed files are scanned to find best-fitting types for properties.
   - The larger the file, the slower the type scanning.
   - The more files, the slower the hashing.  
   - Mitigations: 
      - Type scanning results are cached.
      - Multiple files are hashed/type scanned in parallel.
- - "What is this disgusting `.5f969db29db8fe4dbd4738bf85c80219` folder!? YUCK!"
-   - That's the cache. Don't mess with that.
+ - "What is this disgusting `4c5b497501bc4040a0c41dbf47805704 ` file!? YUCK!"
+   - That is a json file where configuration is kept. You can edit some things in there to change runtime behavior.
    - The name was chosen to avoid conflicts.
  - "I found a bug!"
    - Good. [Let me know about it.](https://github.com/ronnieoverby/Overby.LINQPad.FileDriver/issues/new)
