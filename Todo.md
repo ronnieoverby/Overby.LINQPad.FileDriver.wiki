@@ -10,7 +10,7 @@
   - xml
 - Faster code-gen
   - More short-circuiting during type scanning
-- Edit/Save support
+- Support datagrid edit/saving
 - Support CSV files without a header line (in progress)
 - Utilities for easily writing files to the folder
 - Investigate writing indexes. Ooh la la
