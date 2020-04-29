@@ -1,7 +1,8 @@
 
 - Cleanup messy code (I built this thing quickly)
 - CI/CD
-- Enum inference 
+- Enum inference
+- Enum defined in configuration file
 - Support more file types
   - xls[x]
   - fixed width "flat files"
