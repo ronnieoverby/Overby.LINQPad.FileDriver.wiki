@@ -1,6 +1,6 @@
 ## LINQPad v6
 
-This driver can be installed via nuget. In LINQPad, click `Add Connection` and then `View more drivers...`.
+This driver can be installed via [nuget](https://www.nuget.org/packages/Overby.LINQPad.FileDriver/). In LINQPad, click `Add Connection` and then `View more drivers...`.
 
 ![LP6 Drivers](https://user-images.githubusercontent.com/101028/79165476-3039d000-7db1-11ea-8753-ea6501897f6c.png)
 
