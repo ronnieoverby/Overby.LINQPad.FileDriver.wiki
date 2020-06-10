@@ -12,13 +12,12 @@
   - More short-circuiting during type scanning
 - Support datagrid edit/saving
 - Support CSV files without a header line (in progress)
-- Utilities for easily writing files to the folder
+- Utilities for easily writing files to the folder (new derivative files/copies)
+- Mutating enumerable files (add/remove/update and persist conveniently)
 - Investigate writing indexes. Ooh la la
 - Auto populate when a query writes to the folder
 - Remove all use of params (variadic function parameters) in hot paths (during parsing/~type detection~)
   - There are no optimization for these. An array is allocated EVERY SINGLE TIME
-- Custom bool strings (in progress)
-- Custom null strings (in progress)
 - Configuration API
 - Compressed file support
   - Treat zip/tar as directory
