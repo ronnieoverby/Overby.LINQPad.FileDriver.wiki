@@ -24,3 +24,4 @@
   - .gz.??? support
 - Utilities for generating tables in RDBMS (MSSQL/SQLITE/PG/etc.) and populating the tables
   - This will be very useful when querying the file directly isn't cutting your mustard
+- Navigable Relationships between files
